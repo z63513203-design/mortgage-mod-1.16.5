@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[36,)"
+license="MIT"
+
+[[mods]]
+modId="mortgagemod"
+version="1.0.0"
+displayName="Mortgage Mod"
+description='''
+Мод на ипотеку с классами квартир, воровством, тюрьмой со штрафами и казино.
+'''
+
+[[dependencies.mortgagemod]]
+    modId="forge"
+    mandatory=true
+    versionRange="[36,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.mortgagemod]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.16.5,1.17)"
+    ordering="NONE"
+    side="BOTH"
